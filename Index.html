@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>INVI Investment</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f5f8f5;
+    color: #173b25;
+}
+
+header {
+    background: #064d25;
+    color: white;
+    padding: 22px;
+    text-align: center;
+}
+
+.logo {
+    font-size: 38px;
+    font-weight: 900;
+    letter-spacing: 4px;
+}
+
+header p {
+    font-size: 12px;
+    letter-spacing: 2px;
+}
+
+nav {
+    background: white;
+    padding: 16px;
+    text-align: center;
+    box-shadow: 0 2px 8px #ddd;
+}
+
+nav a {
+    color: #07552a;
+    text-decoration: none;
+    margin: 10px;
+    font-weight: bold;
+}
+
+.hero {
+    background: linear-gradient(135deg, #064d25, #159447);
+    color: white;
+    padding: 75px 20px;
+    text-align: center;
+}
+
+.hero h1 {
+    font-size: 34px;
+    margin-bottom: 18px;
+}
+
+.hero p {
+    line-height: 1.7;
+    max-width: 550px;
+    margin: auto;
+}
+
+.container {
+    max-width: 750px;
+    margin: 35px auto;
+    padding: 20px;
+}
+
+.card {
+    background: white;
+    padding: 28px;
+    border-radius: 12px;
+    margin-bottom: 22px;
+    box-shadow: 0 3px 15px #ddd;
+}
+
+.card h2 {
+    color: #087333;
+    margin-bottom: 15px;
+}
+
+.card p {
+    line-height: 1.8;
+}
+
+input {
+    width: 100%;
+    padding: 14px;
+    margin: 12px 0;
+    border: 1px solid #ccc;
+    border-radius: 7px;
+    font-size: 16px;
+}
+
+button {
+    background: #087333;
+    color: white;
+    padding: 14px;
+    border: none;
+    width: 100%;
+    border-radius: 7px;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.notice {
+    background: #edf7ef;
+    padding: 15px;
+    border-left: 4px solid #087333;
+    margin-top: 15px;
+    line-height: 1.6;
+}
+
+footer {
+    background: #063d20;
+    color: white;
+    padding: 30px;
+    text-align: center;
+    line-height: 1.8;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">INVI</div>
+    <p>INVESTMENT AND SECURITIES LIMITED</p>
+</header>
+
+<nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#status">Investment Enquiries</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<section class="hero" id="home">
+    <h1>Welcome to INVI</h1>
+    <p>
+        A professional investment information
+        platform designed to provide clear
+        information and transparent communication
+        with investors.
+    </p>
+</section>
+
+<div class="container">
+
+<section class="card" id="about">
+    <h2>About INVI</h2>
+    <p>
+        INVI Investment and Securities Limited
+        provides this platform for company
+        information and investor enquiries.
+        Our commitment is to transparency,
+        accountability and clear communication.
+    </p>
+</section>
+
+<section class="card" id="status">
+    <h2>Investment Enquiries</h2>
+
+    <p>
+        Investors can contact our team to request
+        confirmation of their investment records
+        and receive updates concerning their accounts.
+    </p>
+
+    <input type="text"
+    placeholder="Full Name">
+
+    <input type="text"
+    placeholder="Investment Reference Number">
+
+    <input type="email"
+    placeholder="Email Address">
+
+    <button onclick="alert('Please contact our verified company support team for assistance with your enquiry.')">
+        Submit Enquiry
+    </button>
+
+    <div class="notice">
+        <strong>Important Notice:</strong>
+        Submitting an enquiry does not constitute
+        confirmation of an investment or guarantee
+        of a disbursement. No release fee should
+        be paid without independently verified
+        contractual documentation.
+    </div>
+</section>
+
+<section class="card" id="contact">
+    <h2>Contact Our Team</h2>
+    <p>
+        For investment enquiries, documentation
+        and account-related questions, contact
+        our verified company representatives.
+    </p>
+</section>
+
+</div>
+
+<footer>
+    <h2>INVI</h2>
+    Investment and Securities Limited
+    <br>
+    © 2026 INVI. All Rights Reserved.
+</footer>
+
+</body>
+</html>
